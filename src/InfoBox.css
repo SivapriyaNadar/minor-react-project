@@ -1,0 +1,12 @@
+.InfoBox {
+  text-align: center;
+}
+
+.InfoBox h2 {
+  margin-top: 2rem;
+}
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
